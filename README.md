@@ -32,9 +32,7 @@ PYTHONPATH=. py.test
 PYTHONPATH=. py.test --verbose -s  
 ## Przydatne komendy:
 
-### Deaktywacja środowiska wirtualnego
-
- #### deaktywacja
+### Deaktywacja środowiska wirtualnego:
 deactivate  
 
 ## Sprawdzenie, czy widzimy katalog (.venv)
