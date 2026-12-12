@@ -8,7 +8,6 @@ python3 -m venv .venv
 Link: [https://zalnet.pl/virtual-environment-na-ubuntu/(https://zalnet.pl/virtual-environment-na-ubuntu/)]
 ### Tutorial: Środowisko wirtualne Python w Windows – kompletny poradnik
 Link: [https://zalnet.pl/srodowisko-wirtualne-python-windows/(https://zalnet.pl/srodowisko-wirtualne-python-windows/)}
-### Tutorial: 
 
 ## Aktywowanie hermetycznego środowiska
 source .venv/bin/activate
