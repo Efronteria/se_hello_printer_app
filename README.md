@@ -15,7 +15,7 @@ pip install -r requirements.txt
 pip install -r test_requirements.txt  
 
 ## Sprawdź listę zainstalowanych bibliotek:
-pip list
+pip list  
 Sprawdź: tutorial venv oraz biblioteki flask.
 
 ## Uruchamianie applikacji:
@@ -26,11 +26,11 @@ python main.py
 ### Albo możemy uruchomić w taki sposob:
 PYTHONPATH=. FLASK_APP=hello_world flask run
 ### W przegladarce lub za pomoca curl:
-curl 127.0.0.1:5000/
+curl 127.0.0.1:5000/  
 Uruchamianie testów (see: http://doc.pytest.org/en/latest/capture.html):
 
-PYTHONPATH=. py.test
-PYTHONPATH=. py.test --verbose -s
+PYTHONPATH=. py.test  
+PYTHONPATH=. py.test --verbose -s  
 ## Przydatne komendy:
 
 ### Deaktywacja środowiska wirtualnego
@@ -43,8 +43,7 @@ Aktywacja, jeśli wracamy do projektu gdzie jest już środowisko wirtalne
 ## Sprawdzenie, gdzie jest wirtualne środowisko
 ls -a
 
-# aktywacja 
-source .venv/bin/activate
-Miejsce na twoje notatki:
+## Aktywacja 
+source .venv/bin/activate  
 
-# miejsce na twoje notatki
+## Miejsce na twoje notatki
