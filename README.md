@@ -1,13 +1,13 @@
-Aplikacja dydaktyczna wyświetlająca imię i wiadomość w różnych formatach dla zajęć o Continuous Integration, Continuous Delivery i Continuous Deployment na podstawie projektu: [https://github.com/wojciech11/se_hello_printer_app(https://github.com/wojciech11/se_hello_printer_app)]
+Aplikacja dydaktyczna wyświetlająca imię i wiadomość w różnych formatach dla zajęć o Continuous Integration, Continuous Delivery i Continuous Deployment na podstawie projektu: [https://github.com/wojciech11/se_hello_printer_app](https://github.com/wojciech11/se_hello_printer_app)
 
 W projekcie wykorzystamy virtual environment, dla utworzenia hermetycznego środowisko dla aplikacji:
 
 ## Tworzymy hermetyczne środowisko dla bibliotek aplikacji:
 python3 -m venv .venv
 ### Tutorial: Virtual environment na Ubuntu – jak utworzyć środowisko Python
-Link: [https://zalnet.pl/virtual-environment-na-ubuntu/(https://zalnet.pl/virtual-environment-na-ubuntu/)]
+Link: [https://zalnet.pl/virtual-environment-na-ubuntu/](https://zalnet.pl/virtual-environment-na-ubuntu/)
 ### Tutorial: Środowisko wirtualne Python w Windows – kompletny poradnik
-Link: [https://zalnet.pl/srodowisko-wirtualne-python-windows/(https://zalnet.pl/srodowisko-wirtualne-python-windows/)}
+Link: [https://zalnet.pl/srodowisko-wirtualne-python-windows/](https://zalnet.pl/srodowisko-wirtualne-python-windows/)
 
 ## Aktywowanie hermetycznego środowiska
 source .venv/bin/activate
