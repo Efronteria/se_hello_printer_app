@@ -35,8 +35,8 @@ PYTHONPATH=. py.test --verbose -s
 ### Deaktywacja środowiska wirtualnego:
 deactivate  
 
-## Sprawdzenie, czy widzimy katalog (.venv)
-## Sprawdzenie, gdzie jest wirtualne środowisko
+### Sprawdzenie, czy widzimy katalog (.venv)
+### Sprawdzenie, gdzie jest wirtualne środowisko
 ls -a
 
 ## Aktywacja (jeśli wracamy do projektu gdzie jest już środowisko wirtalne):
