@@ -10,9 +10,9 @@ Link: [https://zalnet.pl/virtual-environment-na-ubuntu/](https://zalnet.pl/virtu
 Link: [https://zalnet.pl/srodowisko-wirtualne-python-windows/](https://zalnet.pl/srodowisko-wirtualne-python-windows/)
 
 ## Aktywowanie hermetycznego środowiska
-source .venv/bin/activate
-pip install -r requirements.txt
-pip install -r test_requirements.txt
+source .venv/bin/activate  
+pip install -r requirements.txt  
+pip install -r test_requirements.txt  
 
 ## Sprawdź listę zainstalowanych bibliotek:
 pip list
