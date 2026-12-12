@@ -14,9 +14,8 @@ source .venv/bin/activate
 pip install -r requirements.txt  
 pip install -r test_requirements.txt  
 
-## Sprawdź listę zainstalowanych bibliotek:
+## Sprawdź listę zainstalowanych bibliotek (Sprawdź venv oraz biblioteki flask):
 pip list  
-Sprawdź: tutorial venv oraz biblioteki flask.
 
 ## Uruchamianie applikacji:
 
